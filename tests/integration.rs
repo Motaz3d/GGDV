@@ -1,9 +1,9 @@
-use mizan::dict::{AccountRef, Directory};
-use mizan::gold::{GgdV, GoldPrice};
-use mizan::key::PixKey;
-use mizan::money::Currency;
-use mizan::qr;
-use mizan::spi::{SettlementError, Spi};
+use ggdv::dict::{AccountRef, Directory};
+use ggdv::gold::{GgdV, GoldPrice};
+use ggdv::key::PixKey;
+use ggdv::money::Currency;
+use ggdv::qr;
+use ggdv::spi::{SettlementError, Spi};
 
 #[test]
 fn full_gold_transfer_flow() {

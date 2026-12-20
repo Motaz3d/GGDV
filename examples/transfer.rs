@@ -1,4 +1,4 @@
-use mizan::{AccountRef, Currency, Directory, GgdV, GoldPrice, PixKey, Spi};
+use ggdv::{AccountRef, Currency, Directory, GgdV, GoldPrice, PixKey, Spi};
 
 fn main() {
     // 1) الأوراكل: سعر غرام الذهب (350.00 SAR للغرام)

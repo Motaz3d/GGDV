@@ -1,4 +1,4 @@
-//! # ميزان (Mizan) — نواة نظام دفع فوري عربي مفتوح المصدر
+//! # GGDV — نواة نظام دفع فوري عربي مفتوح المصدر
 //!
 //! مستوحى من معمارية Pix البرازيلي، ويضيف وحدة قيمة ذهبية **GGDv**
 //! (قيمة غرام ذهب عند توقيت محدد).
@@ -13,7 +13,7 @@
 //!
 //! ## مثال
 //! ```
-//! use mizan::{Currency, GoldPrice, GgdV};
+//! use ggdv::{Currency, GoldPrice, GgdV};
 //!
 //! let price = GoldPrice::new(Currency::new("SAR"), 35000, 1_700_000_000);
 //! let amount = GgdV::from_grams(2, price);

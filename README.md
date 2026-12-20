@@ -1,6 +1,4 @@
-# ميزان (Mizan)
-
-> **اسم عمل مؤقت** — الاسم النهائي قيد التشاور.
+# GGDV
 
 **نواة نظام دفع فوري عربي مفتوح المصدر** — مستوحى من معمارية Pix البرازيلي،
 بوحدة قيمة ذهبية (**GGDv**) وبكتابة كاملة بلغة **Rust**.
@@ -54,7 +52,7 @@ cargo run --example transfer   # مثال حيّ لتحويل بالقيمة ا�
 ## مثال
 
 ```rust
-use mizan::{AccountRef, Currency, Directory, GgdV, GoldPrice, PixKey, Spi};
+use ggdv::{AccountRef, Currency, Directory, GgdV, GoldPrice, PixKey, Spi};
 
 // 1) الأوراكل: سعر غرام الذهب (350.00 SAR للغرام)
 let price = GoldPrice::new(Currency::new("SAR"), 35_000, 1_700_000_000);
