@@ -1,0 +1,12 @@
+[package]
+name = "mizan"
+version = "0.1.0"
+edition = "2021"
+description = "نواة نظام دفع فوري عربي مفتوح المصدر: SPI + DICT + QR ووحدة القيمة الذهبية GGDv"
+license = "MIT"
+repository = "https://github.com/OWNER/mizan"
+readme = "README.md"
+keywords = ["payments", "instant-payments", "gold", "arab", "rust"]
+categories = ["finance"]
+
+[dependencies]

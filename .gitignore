@@ -1,0 +1,10 @@
+# Build artifacts
+/target
+**/*.rs.bk
+
+# Internal tooling (aiweb logs & PDF pipeline) — not part of the project
+/logs/
+/scripts/
+
+# OS
+.DS_Store
